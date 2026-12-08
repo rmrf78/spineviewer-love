@@ -113,7 +113,7 @@ jobs:
           dist_dir=dist/SpineLoveEX-linux-${{ matrix.artifact }}
           mkdir -p "$dist_dir"
           cp "$app_dir/spinelove_qt" "$dist_dir/spinelove"
-          cp -r "$app_dir/NotoSansSC-Regular.ttf" "$app_dir/render_d3d11" "$dist_dir/"
+          cp -r "$app_dir/NotoSansSC-Regular.ttf" "$app_dir/render_d3d11" "$app_dir/FrameworkShaders" "$dist_dir/"
           tar -C dist -czf "$dist_dir.tar.gz" SpineLoveEX-linux-${{ matrix.artifact }}
 
       - name: Upload build
